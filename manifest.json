@@ -1,1 +1,47 @@
-{"books":[{"bookUuid":"1005d8ba-1122-4395-8bad-1c8abbee2965","entities":190,"imagesMissingBodies":133,"imagesReferenced":133,"mapFeatures":51,"maps":2,"packagePath":"books/jindan-yifu","packageVersion":1,"title":"金丹遗府"}],"owner":"JinTongXue-git","repos":{"data":"novel-data","file":"novel-bookshelf-space","meta":"wong-muse-handoff"},"schemaVersion":1,"separationTest":{"knownGaps":["image bodies","snapshot cells","map backup payloads","SVG metadata bodies"],"structuredDataRoundTrip":"passed 2026-12-21"},"software":{"name":"书架空间","slug":"shu-jia-kong-jian","specRepo":"novel-bookshelf-space","version":"1.0.0"},"updatedAt":"2026-12-21T23:08+08:00"}
+{
+ "updatedAt": "2026-12-22",
+ "owner": "JinTongXue-git",
+ "repos": {
+  "meta": {
+   "name": "wong-muse-handoff",
+   "role": "元信息：交接入口、当前状态、版本清单",
+   "files": [
+    "README.md",
+    "CURRENT_STATE.md",
+    "manifest.json"
+   ]
+  },
+  "code": {
+   "name": "novel-bookshelf-space",
+   "role": "小说素材空间当前源码（source/ 为空间源码根，二进制资产 .b64 存）",
+   "sourceSlug": "xiao-shuo-su-cai-kong-jian",
+   "sourceFiles": 221,
+   "binaryAssetsB64": 150,
+   "aiGuide": "source/AI-GUIDE.md"
+  },
+  "data": {
+   "name": "novel-data",
+   "role": "书架数据与《金丹遗府》整书包（manifest + 198张照片本体 .b64）",
+   "books": [
+    "books/jindan-yifu"
+   ]
+  }
+ },
+ "book": {
+  "title": "金丹遗府",
+  "bookUuid": "d100f5c8-cde5-4a13-82d6-6bb1116d3066",
+  "fingerprint": "34fb224a6d609dbf09313119e3bfb913f383cf6c151a74cf5890e293df36c349",
+  "chapters": 16,
+  "words": 55299,
+  "entities": 182,
+  "markdownDocs": 14,
+  "characters": 33,
+  "maps": 2,
+  "mapFeatures": 51,
+  "images": 198,
+  "imageBytes": 7714834,
+  "snapshotImages": 10,
+  "status": "第一卷16章待审，未发布"
+ },
+ "restore": "读 README.md 一步步重建；验证数字见 README 对照验证一节"
+}
